@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://cpqlr2m6ghmmw"]
+
+[ext_resource type="Shader" path="res://shaders/flower_shdr.gdshader" id="1_k4rrp"]
+[ext_resource type="Texture2D" uid="uid://co7lyl8x2vi7" path="res://imgs/flower.png" id="2_sr8o6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fi4vn"]
+resource_local_to_scene = true
+shader = ExtResource("1_k4rrp")
+shader_parameter/flower_color = Color(0.798024, 0.149731, 1.92523e-06, 1)
+shader_parameter/glow_intensity = 0.715
+
+[node name="Flower" type="Node2D"]
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture_filter = 1
+material = SubResource("ShaderMaterial_fi4vn")
+scale = Vector2(2.685, 2.685)
+texture = ExtResource("2_sr8o6")
